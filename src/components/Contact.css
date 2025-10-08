@@ -1,0 +1,52 @@
+.contact {
+  text-align: center;
+  background-color: #0d0d0d;
+  border-radius: 10px;
+  padding: 80px 10%;
+}
+
+.contact h2 {
+  color: #00bcd4;
+  margin-bottom: 30px;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #222;
+  color: white;
+  font-size: 1rem;
+  outline: none;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+  border: 1px solid #00bcd4;
+}
+
+.contact button {
+  background: #00bcd4;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact button:hover {
+  background: #0097a7;
+  transform: scale(1.03);
+}
